@@ -3,7 +3,9 @@
 <p align="center"><strong>Plan. Travel. Discover.</strong></p>
 
 <p align="center">
-  <img alt="Version" src="https://img.shields.io/badge/Version-1.0.2-blue?style=for-the-badge">
+  <a href="https://github.com/sourajit-01/TripMate-AI/releases/download/v1.0.2/TripMate-AI.apk"><img alt="Download APK" src="https://img.shields.io/badge/Download-APK-34A853?style=for-the-badge&logo=android&logoColor=white"></a>
+  <a href="https://github.com/sourajit-01/TripMate-AI/releases/tag/v1.0.2"><img alt="Version" src="https://img.shields.io/badge/Version-v1.0.2-blue?style=for-the-badge"></a>
+  <img alt="Status" src="https://img.shields.io/badge/Status-Pre--release-orange?style=for-the-badge">
   <img alt="Android" src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white">
   <img alt="Tests" src="https://img.shields.io/badge/Tests-17%20passed-34A853?style=for-the-badge">
 </p>
@@ -47,7 +49,9 @@
 
 ## 📲 Download for Android
 
-The APK has been built locally. Check the [GitHub Releases](https://github.com/sourajit-01/TripMate-AI/releases) page for published builds.
+[**Download TripMate-AI.apk — v1.0.2**](https://github.com/sourajit-01/TripMate-AI/releases/download/v1.0.2/TripMate-AI.apk) · [Release notes](https://github.com/sourajit-01/TripMate-AI/releases/tag/v1.0.2)
+
+This is an Android testing pre-release, not a Play Store release.
 
 AI requires a verified account, internet access, a functioning backend and available quota. Device compatibility and release signing should be verified before distribution.
 
