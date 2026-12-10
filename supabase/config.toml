@@ -1,0 +1,24 @@
+project_id = "android-projects-ai"
+
+[functions.android-ai]
+verify_jwt = false # Explicit Firebase verification in the handler, not anonymous access.
+
+[functions.tripmate-ai]
+verify_jwt = false
+entrypoint = "./functions/android-ai/index.ts"
+
+[functions.medimate-ml]
+verify_jwt = false
+entrypoint = "./functions/android-ai/index.ts"
+
+[functions.spendsense-ai]
+verify_jwt = false
+entrypoint = "./functions/android-ai/index.ts"
+
+[functions.studysync-ai]
+verify_jwt = false
+entrypoint = "./functions/android-ai/index.ts"
+
+[functions.bookswap]
+verify_jwt = false
+entrypoint = "./functions/android-ai/index.ts"

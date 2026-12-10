@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "635842150535",
+    "project_id": "tripmate-ai-sourajit",
+    "storage_bucket": "tripmate-ai-sourajit.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:635842150535:android:e4784278f28fdeeb2d3822",
+        "android_client_info": {
+          "package_name": "com.sourajit.tripmateai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA22kVKyax4wJ2ot7vK1Ud52WAn78obNAI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

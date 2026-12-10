@@ -1,0 +1,6 @@
+Explore > filter or search > open destination > plan a trip.
+Choose starting city, date, traveler count, optional INR budget, and one or more route stops with nights.
+Trips > open the saved trip to manage itinerary, budget, bookings and packing. Changes are saved on the device.
+Profile > account / preferences / TripGenius Website. Firebase accounts do not currently sync or own the local trip store.
+AI > send travel questions only after verified sign-in and server setup. Do not treat AI output as current fares, schedules or restrictions.
+

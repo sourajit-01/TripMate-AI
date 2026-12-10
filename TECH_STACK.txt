@@ -1,0 +1,9 @@
+TripMate AI
+Flutter and Dart; Material UI (Material 3)
+Firebase Authentication (email flow); Cloud Functions for Firebase and Gemini server integration source
+SharedPreferencesAsync for private device-local trips, bookmarks, and preferences
+Bundled Inter font; Android vector launcher artwork; credited Wikimedia Munnar photography
+url_launcher for official tourism, directions and the TripGenius website
+Exact INR minor-unit arithmetic; supports offline itinerary clipboard export without booking references and expenses.
+
+

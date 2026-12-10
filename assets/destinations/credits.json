@@ -1,0 +1,157 @@
+{
+  "darjeeling": {
+    "title": "Kanchenjunga from Darjeeling.jpg",
+    "creator": "Maitreyee12",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kanchenjunga_from_Darjeeling.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "caption": "Kangchenjunga from Tiger Hill, near Darjeeling.",
+    "changes": "Wikimedia copy at 960x692; displayed with a crop in the app.",
+    "width": 960,
+    "height": 692,
+    "bytes": 173443
+  },
+  "gangtok": {
+    "title": "Tsomgo Lake, Sikkim.jpg",
+    "creator": "Varun Pratap",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tsomgo_Lake%2C_Sikkim.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "caption": "Tsomgo Lake, a mountain excursion from Gangtok.",
+    "changes": "Wikimedia copy at 960x540; displayed with a crop in the app.",
+    "width": 960,
+    "height": 540,
+    "bytes": 161838
+  },
+  "gulmarg": {
+    "title": "Winter postcard from Kashmir! (45869758282).jpg",
+    "creator": "Rajarshi MITRA",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Winter_postcard_from_Kashmir%21_%2845869758282%29.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "caption": "Apharwat Peak above Gulmarg in winter.",
+    "changes": "Wikimedia copy at 960x598; displayed with a crop in the app.",
+    "width": 960,
+    "height": 598,
+    "bytes": 125067
+  },
+  "nainital": {
+    "title": "NAINI LAKE, nainital.jpg",
+    "creator": "Harshvardhan thakur",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:NAINI_LAKE%2C_nainital.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "caption": "Naini Lake in Nainital.",
+    "changes": "Wikimedia copy at 960x720; displayed with a crop in the app.",
+    "width": 960,
+    "height": 720,
+    "bytes": 144851
+  },
+  "palolem-beach": {
+    "title": "View of Palolem Beach from left end.jpg",
+    "creator": "Mahabalaindia",
+    "caption": "The curve of Palolem Beach in South Goa.",
+    "width": 1280,
+    "height": 803,
+    "bytes": 259120,
+    "changes": "Framed with an in-app crop.",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_of_Palolem_Beach_from_left_end.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "varkala-beach": {
+    "title": "Varkala beach from above.jpg",
+    "creator": "Kondephy",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Varkala_beach_from_above.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "caption": "Arabian Sea and the shoreline from Varkala Cliff.",
+    "changes": "Wikimedia copy at 960x640; displayed with a crop in the app.",
+    "width": 960,
+    "height": 640,
+    "bytes": 156793
+  },
+  "puri-beach": {
+    "title": "Waves at Puri Beach",
+    "creator": "User-supplied photograph",
+    "caption": "Waves and shoreline at Puri Beach.",
+    "width": 1536,
+    "height": 864,
+    "bytes": 379382,
+    "changes": "Exact user-supplied JPEG; fitted to the app layout."
+  },
+  "hampi": {
+    "title": "Virupaksha Temple at sunset",
+    "creator": "User-supplied photograph",
+    "caption": "Virupaksha Temple under a sunset sky in Hampi.",
+    "width": 528,
+    "height": 297,
+    "bytes": 70157,
+    "changes": "Exact user-supplied JPEG; fitted to the app layout."
+  },
+  "konark-sun-temple": {
+    "title": "Konark Sun Temple frontview.jpg",
+    "creator": "AnB Ankush Banerjee",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Konark_Sun_Temple_frontview.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Wikimedia copy at 960x720; displayed with a crop in app.",
+    "width": 960,
+    "height": 720,
+    "bytes": 187121
+  },
+  "jaipur": {
+    "title": "Windy facade.jpg",
+    "creator": "Sumit Das",
+    "caption": "The sandstone facade of Hawa Mahal in Jaipur.",
+    "width": 1280,
+    "height": 852,
+    "bytes": 471890,
+    "changes": "Framed with an in-app crop.",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Windy_facade.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "varanasi": {
+    "title": "Varanasi ghats and boats",
+    "creator": "User-supplied photograph",
+    "caption": "Boats on the Ganga in front of the Varanasi ghats.",
+    "width": 2048,
+    "height": 1365,
+    "bytes": 1124744,
+    "changes": "Exact user-supplied JPEG; fitted to the app layout."
+  },
+  "golden-temple": {
+    "title": "Golden Temple - Amritsar India.jpg",
+    "creator": "Wingedtree",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Golden_Temple_-_Amritsar_India.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Wikimedia copy at 960x640; displayed with a crop in app.",
+    "width": 960,
+    "height": 640,
+    "bytes": 166067
+  },
+  "rameswaram": {
+    "title": "Ramanathaswamy Temple - Rameshwaram.jpg",
+    "creator": "Earth-Bound Misfit, I",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ramanathaswamy_Temple_-_Rameshwaram.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "changes": "Wikimedia copy at 960x643; displayed with a crop in app.",
+    "width": 960,
+    "height": 643,
+    "bytes": 125021
+  },
+  "munnar": {
+    "title": "View of tea plantations at Munnar.jpg",
+    "creator": "© 2011 Jee & Rani Nature Photography (License: CC BY-SA 4.0 )",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_of_tea_plantations_at_Munnar.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Wikimedia copy at 960x720; displayed with a crop in app.",
+    "width": 960,
+    "height": 720,
+    "bytes": 227139
+  }
+}

@@ -1,0 +1,7 @@
+1. In Android Studio select Open, then choose the folder containing pubspec.yaml.
+2. Run flutter pub get and flutter test in its Terminal.
+3. Choose an Android emulator or connected phone and run flutter run.
+4. For Firebase, register Android package com.sourajit.tripmateai and enable Email/Password. Copy firebase.example.json to firebase.local.json, fill in its client values, and run flutter run --dart-define-from-file=firebase.local.json.
+5. Debug APK: flutter build apk --debug. To include your Firebase Android client config, append --dart-define-from-file=firebase.local.json.
+Gemini setup and deployment limitations: see API_SETUP.md. Never place Gemini keys in an Android config file.
+

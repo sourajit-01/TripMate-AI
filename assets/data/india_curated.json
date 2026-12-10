@@ -1,0 +1,135 @@
+{
+  "version": 2,
+  "scope": "India",
+  "sourceKind": "editorial",
+  "regions": [
+    {
+      "region": "Kerala",
+      "kind": "state",
+      "places": [
+        {
+          "name": "Munnar",
+          "category": "Hills"
+        },
+        {
+          "name": "Varkala Beach",
+          "category": "Beach"
+        }
+      ]
+    },
+    {
+      "region": "West Bengal",
+      "kind": "state",
+      "places": [
+        {
+          "name": "Darjeeling",
+          "category": "Hills"
+        }
+      ]
+    },
+    {
+      "region": "Sikkim",
+      "kind": "state",
+      "places": [
+        {
+          "name": "Gangtok",
+          "category": "Hills"
+        }
+      ]
+    },
+    {
+      "region": "Jammu and Kashmir",
+      "kind": "unionTerritory",
+      "places": [
+        {
+          "name": "Gulmarg",
+          "category": "Hills"
+        }
+      ]
+    },
+    {
+      "region": "Uttarakhand",
+      "kind": "state",
+      "places": [
+        {
+          "name": "Nainital",
+          "category": "Hills"
+        }
+      ]
+    },
+    {
+      "region": "Goa",
+      "kind": "state",
+      "places": [
+        {
+          "name": "Palolem Beach",
+          "category": "Beach"
+        }
+      ]
+    },
+    {
+      "region": "Odisha",
+      "kind": "state",
+      "places": [
+        {
+          "name": "Puri Beach",
+          "category": "Beach"
+        },
+        {
+          "name": "Konark Sun Temple",
+          "category": "Heritage"
+        }
+      ]
+    },
+    {
+      "region": "Karnataka",
+      "kind": "state",
+      "places": [
+        {
+          "name": "Hampi",
+          "category": "Heritage"
+        }
+      ]
+    },
+    {
+      "region": "Rajasthan",
+      "kind": "state",
+      "places": [
+        {
+          "name": "Jaipur",
+          "category": "Heritage"
+        }
+      ]
+    },
+    {
+      "region": "Uttar Pradesh",
+      "kind": "state",
+      "places": [
+        {
+          "name": "Varanasi",
+          "category": "Pilgrimage"
+        }
+      ]
+    },
+    {
+      "region": "Punjab",
+      "kind": "state",
+      "places": [
+        {
+          "name": "Golden Temple",
+          "category": "Pilgrimage"
+        }
+      ]
+    },
+    {
+      "region": "Tamil Nadu",
+      "kind": "state",
+      "places": [
+        {
+          "name": "Rameswaram",
+          "category": "Pilgrimage"
+        }
+      ]
+    }
+  ]
+}
